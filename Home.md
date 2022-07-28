@@ -6,4 +6,4 @@ Welcome to the ecommerce_empresa_x wiki!
 
 ## Seção de Funcionalidades 
 
-_Funcionalidade 1 _
+_Funcionalidade 1_
